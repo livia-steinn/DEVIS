@@ -30,7 +30,7 @@ function atualizarStatus( id, novoStatus) {
     maquina.status = novoStatus; // faz a alteracao em memoria
 
     salvarMaquinas(maquinas); // Grava no disco
-    console.log(`[SUCESSO] Maquina ID ${maquina.id}) alterada: $'{statusAnterior}' → '${novoStatus}'`);
+    console.log(`[SUCESSO] Maquina ID ${maquina.id}) alterada: '${statusAnterior}' → '${novoStatus}'`);
     return true;
 }
 

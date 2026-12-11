@@ -1,20 +1,26 @@
 [
     {
         "id":1,
-        "nome":"Fresadora",
+        "nome":"Eletroerosao",
         "setor": "Ferramentaria",
-        "status": "em manutencao"
+        "status": "manutencao"
     },
     {
         "id":2,
-        "nome":"Torno",
-        "setor": "Usinagem",
-        "status": "produzindo"
+        "nome":"Prensa 50T",
+        "setor": "Estamparia",
+        "status": "operacional"
     },
     {
         "id":5,
+        "nome":"Guilhotina hidraulica",
+        "setor": "corte",
+        "status": "operacional"
+    },
+    {
+        "id":10,
         "nome":"Guilhotina",
-        "setor": "Ferramentaria",
-        "status": "produzindo"
+        "setor": "Serralheria",
+        "status": "operacional"
     }
 ]
