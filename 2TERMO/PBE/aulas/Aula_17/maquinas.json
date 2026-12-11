@@ -1,0 +1,20 @@
+[
+    {
+        "id":1,
+        "nome":"Fresadora",
+        "setor": "Ferramentaria",
+        "status": "em manutencao"
+    },
+    {
+        "id":2,
+        "nome":"Torno",
+        "setor": "Usinagem",
+        "status": "produzindo"
+    },
+    {
+        "id":5,
+        "nome":"Guilhotina",
+        "setor": "Ferramentaria",
+        "status": "produzindo"
+    }
+]
